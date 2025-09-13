@@ -1,0 +1,6 @@
+@hubd_HostAddress = http://localhost:5182
+
+GET {{hubd_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
